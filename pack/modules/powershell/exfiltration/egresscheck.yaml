@@ -21,10 +21,6 @@ min_language_version: '2'
 comments:
   - https://github.com/stufus/egresscheck-framework
 options:
-  - name: Agent
-    description: Agent to generate the source traffic on
-    required: true
-    value: ''
   - name: ip
     description: Target IP Address
     required: true

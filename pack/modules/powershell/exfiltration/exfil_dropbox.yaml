@@ -25,10 +25,6 @@ comments:
   - 'Ported to powershell2 from script by Laurent Kempe: http://laurentkempe.com/2016/04/07/Upload-files-to-DropBox-from-PowerShell/'
   - Use forward slashes for the TargetFilePath
 options:
-  - name: Agent
-    description: Agent to use
-    required: true
-    value: ''
   - name: SourceFilePath
     description: /path/to/file
     required: true
