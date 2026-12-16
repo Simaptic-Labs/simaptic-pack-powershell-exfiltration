@@ -1,4 +1,4 @@
-# empire-pack-powershell-exfiltration
+# simaptic-pack-powershell-exfiltration
 
 PowerShell exfiltration modules
 
